@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSE 121 sem 2</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- ===========================
+         HEADER & NAVIGATION
+         =========================== -->
+    <header>
+        <div class="container">
+            <a href="#home" class="logo">🎓 Summer Academy School Punjab</a>
+            <nav>
+                <ul id="nav-menu">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <!-- Mobile Menu Toggle Button -->
+            <button class="menu-toggle" id="menu-toggle">☰</button>
+        </div>
+    </header>
+
+    <!-- ===========================
+         HOME SECTION (HERO)
+         =========================== -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Summer Academy School</h1>
+            <p>Your Gateway to Success and Excellence in Education</p>
+            <!-- Interactive Welcome Button -->
+            <button class="welcome-btn" id="welcome-btn">Click for a Special Message!</button>
+            <p id="welcome-message" style="display: none; margin-top: 1.5rem; font-size: 1.2rem; font-weight: bold;">
+                ✨ Welcome to our school! We're excited to have you here! ✨
+            </p>
+        </div>
+    </section>
+
+    <!-- ===========================
+         ABOUT SECTION
+         =========================== -->
+    <section id="about">
+        <div class="container">
+            <h2>About Our School</h2>
+            <div class="about-content">
+                <p>
+                    Summer Academy School is a leading educational institution dedicated to providing quality education 
+                    and fostering the development of well-rounded students. Since its establishment, we have been 
+                    committed to academic excellence and character development.
+                </p>
+                <p>
+                    Our experienced faculty members are passionate about teaching and mentoring students to achieve 
+                    their full potential. We believe in creating a supportive learning environment where every student 
+                    can thrive and succeed.
+                </p>
+                <p>
+                    With state-of-the-art facilities and modern teaching methods, we prepare students for challenges 
+                    of the future while instilling values of integrity, discipline, and social responsibility.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===========================
+         COURSES SECTION
+         =========================== -->
+    <section id="courses">
+        <div class="container">
+            <h2>Our Courses</h2>
+            <div class="courses-grid">
+                <!-- Course 1 -->
+                <div class="course-card">
+                    <h3>📚 Science & Technology</h3>
+                    <p>
+                        Explore the wonders of science through hands-on experiments and modern laboratory facilities. 
+                        Learn physics, chemistry, and biology in an interactive environment.
+                    </p>
+                    <button class="course-btn">Learn More</button>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card">
+                    <h3>🔢 Mathematics & Logic</h3>
+                    <p>
+                        Develop problem-solving skills and mathematical thinking. Our curriculum covers arithmetic, 
+                        algebra, geometry, and advanced mathematical concepts.
+                    </p>
+                    <button class="course-btn">Learn More</button>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card">
+                    <h3>📖 Languages & Literature</h3>
+                    <p>
+                        Master English and other languages with expert instructors. Enhance communication skills 
+                        through reading, writing, and literature study.
+                    </p>
+                    <button class="course-btn">Learn More</button>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="course-card">
+                    <h3>🎨 Arts & Creativity</h3>
+                    <p>
+                        Express yourself through various art forms including drawing, painting, music, and dance. 
+                        Develop creative thinking and artistic appreciation.
+                    </p>
+                    <button class="course-btn">Learn More</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===========================
+         CONTACT SECTION
+         =========================== -->
+    <section id="contact">
+        <div class="container">
+            <h2>Get in Touch</h2>
+            <div class="contact-container">
+                <!-- Success Message (Hidden by default) -->
+                <div class="success-message" id="success-message">
+                    ✓ Thank you! Your message has been sent successfully. We'll get back to you soon!
+                </div>
+
+                <!-- Contact Form -->
+                <form id="contact-form">
+                    <!-- Name Field -->
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name">
+                        <span class="error-message" id="name-error">Please enter your full name</span>
+                    </div>
+
+                    <!-- Email Field -->
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email address">
+                        <span class="error-message" id="email-error">Please enter a valid email address</span>
+                    </div>
+
+                    <!-- Message Field -->
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" placeholder="Write your message here..."></textarea>
+                        <span class="error-message" id="message-error">Please enter a message</span>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="submit-btn">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===========================
+         FOOTER
+         =========================== -->
+    <footer>
+        <p>&copy; 2026 Summer Academy School. All rights reserved.</p>
+        <p>📍 123 Education Street | 📞 (555) 123-4567 | 📧 info@greenfielacademy.edu</p>
+    </footer>
+
+    <!-- ===========================
+         JAVASCRIPT
+         =========================== -->
+    <script src="script.js"></script>
+</body>
+</html>
